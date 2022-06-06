@@ -18,6 +18,11 @@ let data = [
 let summary = "Some description about this transaction"
 let currency = "Php"
 
-document.body.appendChild(new JournalEntryForm(data, summary, currency));
+let JEF = new JournalEntryForm(data, summary, currency); //returns a <form> element
+
+JEF.action = "some/file.php";
+JEF.method = "post"; // default is post
+
+document.body.appendChild(JEF);
 ```
 
